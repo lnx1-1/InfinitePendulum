@@ -1,0 +1,10 @@
+.pio/
+.vscode/
+.idea/
+
+*.log
+*.tmp
+*.bak
+
+Docs/**/~*.lck
+Docs/**/fp-info-cache
